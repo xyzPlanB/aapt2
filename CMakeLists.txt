@@ -1,8 +1,8 @@
-cmake_minimum_required(VERSION 3.14.2)
+cmake_minimum_required(VERSION 4.3.3)
 project(build-tools)
 
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_C_STANDARD 17)
+set(CMAKE_CXX_STANDARD 23)
 
 if(ANDROID_ABI STREQUAL "arm64-v8a" OR ANDROID_ABI STREQUAL "armeabi-v7a")
     enable_language(ASM)
@@ -20,7 +20,7 @@ set(CMAKE_EXE_LINKER_FLAGS "-static")
 
 # platform tools version
 # see the misc/platform_tools_version.h
-set(TOOLS_VERSION 35.0.2)
+set(TOOLS_VERSION 36.0.0)
 set(SRC ${PROJECT_SOURCE_DIR}/submodules)
 
 # 64-bit off_t for lseek.
