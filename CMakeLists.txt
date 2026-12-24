@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 4.3.3)
 project(build-tools)
 
 set(CMAKE_C_STANDARD 17)
-set(set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_MODULE_STD OFF)
 set(CMAKE_CXX_SCAN_FOR_MODULES OFF)
 
